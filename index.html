@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DESIGNHER</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/bestsellers.css">
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+        <!-- aos -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <!-- font cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <!-- light box -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.css">
+</head>
+
+<body>
+    <header>
+        <div class="top-nav">
+            <div class="container">
+                <div class="main-top-nav">
+                    <div class="nav-text">
+                        <span class="top-nav-txt text-uppercase">Sign Up for extra benifits</span>
+                    </div>
+                    <div class="register">
+                        <button class="login" type="button" data-bs-toggle="modal" data-bs-target="#exampleModalToggle">
+                            LOGIN/REGISTER
+                        </button>
+                        <div class="social-icons">
+                            <a href=""><img src="./images/pinterest.svg" alt=""></a>
+                            <a href=""><img src="./images/twitter.svg" alt=""></a>
+                            <a href=""><img src="./images/facebook.svg" alt=""></a>
+                            <a href=""><img src="./images/instagram.svg" alt=""></a>
+                            <a href=""><img src="./images/heart.svg" alt=""></a>
+                            <a href=""><img src="./images/cart.svg" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal fade" id="exampleModalToggle" aria-hidden="true"
+                    aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-1">
+                                <div class="modal-1-img">
+                                    <img src="./images/madal-1-img.svg" alt="">
+                                </div>
+                                <div class="modal-body">
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Close"></button>
+                                    <form class="form">
+                                        <h2>Login</h2>
+                                        <div class="flex-column">
+                                            <label>Account </label>
+                                        </div>
+                                        <div class="inputForm">
+                                            <img src="./images/user-icon.svg" alt="">
+                                            <input placeholder="Your name" class="input" type="text">
+                                        </div>
+                                        <div class="flex-column">
+                                            <label>Password</label>
+                                        </div>
+                                        <div class="inputForm">
+                                            <img src="./images/user-icon.svg" alt="">
+                                            <input placeholder="Your password" class="input" type="password">
+                                        </div>
+                                        <div class="forgot ms-auto">
+                                            <a href="">Forgot password</a>
+                                        </div>
+                                        <button class="button-submit">Login</button>
+                                        <p class="p">Don't have an account?
+                                            <button class="register-from" type="button" data-bs-toggle="modal"
+                                                data-bs-target="#exampleModalToggle2">Register</button>
+                                        </p>
+                                        <div class="flex-row">
+                                            <button class="btn-google">
+                                                <img src="./images/Google.png" alt="">
+                                                <a href="">Google</a>
+                                            </button>
+                                            <button class="btn-facebook">
+                                                <img src="./images/Facebook Circled.png" alt="">
+                                                <a href="">Facebook</a>
+                                            </button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <div class="nav-logo">
+                    <a class="navbar-brand" href="#HOME">DESIGNHER</a>
+                    <span class="text-uppercase">Accessories & More</span>
+                </div>
+                <button class="btn btn-outline-dark d-lg-none" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item ">
+                            <a id="HOME" class="nav-link p-0" aria-current="page" href="#">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link p-0" href="./new.html">NEW</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle p-0" href="./bestsellers.html" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                SHOP
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="./about.html" class="nav-link p-0">ABOUT</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="./blog.html" class="nav-link p-0">BLOG</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="./contact.html" class="nav-link p-0">CONTACT</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="./sale.html" class="nav-link p-0">SALE</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn1" type="submit"><img src="./images/search-icon1.svg" alt=""></button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasMenuLabel">DESIGNHER</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">NEW</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">SHOP</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#">ABOUT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">BLOG</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">CONTACT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">SALE</a></li>
+                </ul>
+                <form class="d-flex pt-5" role="search">
+                    <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn1" type="submit"><img src="./images/search-icon1.svg" alt=""></button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <section class="banner-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="banner-content" data-aos="fade-right" data-aos-duration="1200">
+                        <span data-aos="fade-up" data-aos-delay="100">Explore Our</span>
+                        <h1 class="text-uppercase" data-aos="fade-up" data-aos-delay="200">
+                            Newest<br> COLLECTION
+                        </h1>
+                        <div class="underline" data-aos="zoom-in" data-aos-delay="300"></div>
+                        <div class="button1" data-aos="fade-up" data-aos-delay="400">
+                            <a href="" class="cmn-btn"><span>VIEW ALL</span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="banner-img" data-aos="fade-left" data-aos-duration="1200">
+                        <img src="./images/index-banner-1-cropped.svg" alt="">
+                        <div class="small-img" data-aos="zoom-in" data-aos-delay="300">
+                            <img src="./images/index-small-banner.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="banner-text" data-aos="fade-up" data-aos-delay="300">
+            <span class="banner-textt">SHOP OUR NEW PRODUCT OF THE SEASON</span>
+        </div>
+    </section>
+
+    <section class="top-product limited" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container">
+            <div class="top-product-heading" data-aos="fade-up" data-aos-delay="100">
+                <h2>new arrivals</h2>
+            </div>
+            <div class="main-arrival">
+                <div class="col-20" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="product-card">
+                        <div>
+                            <img src="./images/arr-1.svg" alt="">
+                        </div>
+                        <p>Necklace Set</p>
+                        <div class="product-price d-flex justify-content-center">
+                            <p class="mb-0"><i class="fa-solid fa-indian-rupee-sign"></i>300</p>
+                            <p class="mb-0"><i class="fa-solid fa-indian-rupee-sign"></i>220</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-20" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="product-card">
+                        <div>
+                            <img src="./images/arr-2.svg" alt="">
+                        </div>
+                        <p>Butterfly Cluture</p>
+                        <div class="product-price d-flex justify-content-center">
+                            <p class="mb-0"><i class="fa-solid fa-indian-rupee-sign"></i>300</p>
+                            <p class="mb-0"><i class="fa-solid fa-indian-rupee-sign"></i>220</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-20" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="product-card">
+                        <div>
+                            <img src="./images/arr-3.svg" alt="">
+                        </div>
+                        <p>Brown Sunglass</p>
+                        <div class="product-price d-flex justify-content-center">
+                            <p class="mb-0"><i class="fa-solid fa-indian-rupee-sign"></i>300</p>
+                            <p class="mb-0"><i class="fa-solid fa-indian-rupee-sign"></i>220</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-20" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="product-card">
+                        <div>
+                            <img src="./images/arr-4.svg" alt="">
+                        </div>
+                        <p>Flower Headband</p>
+                        <div class="product-price d-flex justify-content-center">
+                            <p class="mb-0"><i class="fa-solid fa-indian-rupee-sign"></i>300</p>
+                            <p class="mb-0"><i class="fa-solid fa-indian-rupee-sign"></i>220</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-20" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="product-card">
+                        <div>
+                            <img src="./images/arr-5.svg" alt="">
+                        </div>
+                        <p>Tulip Claw Clip</p>
+                        <div class="product-price d-flex justify-content-center">
+                            <p class="mb-0"><i class="fa-solid fa-indian-rupee-sign"></i>300</p>
+                            <p class="mb-0"><i class="fa-solid fa-indian-rupee-sign"></i>220</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="button1" data-aos="fade-up" data-aos-delay="600">
+                <a href="" class="cmn-btn"><span>VIEW ALL</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="about-left">
+                        <img src="./images/about-img.svg" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-right" data-aos-delay="600">
+                    <div class="about-right">
+                        <h2 class="cmn-head">Welcome</h2>
+                        <p class="cmn-para">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                            tempor incididunt ut labore et dolore magna aliqua Ut enim ad minim veniam.</p>
+                        <a class="cmn-btn" href=""><span>View All</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Birthday-Sale -->
+
+    <section class="birthday-sale-sec">
+        <div class="container">
+            <div class="row ">
+                <div class="col-12 col-lg-5 col-xl-5" data-aos="fade-right" data-aos-delay="100">
+                    <div class="birthday-sale-left">
+                        <span class="birthday-span" data-aos="fade-up" data-aos-delay="200">Birthday</span>
+                        <h2 class="birthday-head text-uppercase" data-aos="fade-up" data-aos-delay="300">sale</h2>
+                        <p class="birthday-para" data-aos="fade-up" data-aos-delay="400">Upto 30% Off</p>
+                        <a class="cmn-btn" href="" data-aos="zoom-in" data-aos-delay="500"><span>View All</span></a>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-7 col-xl-7">
+                    <div class="birthday-sale-right">
+                        <div class="fist-slide">
+                            <div style="--i: 1"><img src="./images/birth-sale1.png" alt=""></div>
+                            <div style="--i: 2"><img src="./images/birth-sale2.png" alt=""></div>
+                            <div style="--i: 3"><img src="./images/birth-sale3.png" alt=""></div>
+                            <div style="--i: 4"><img src="./images/birth-sale4.png" alt=""></div>
+                            <div style="--i: 5"><img src="./images/birth-sale5.png" alt=""></div>
+                        </div>
+                        <div class="second-slide">
+                            <div style="--i: 1"><img src="./images/birth-sale2.png" alt=""></div>
+                            <div style="--i: 2"><img src="./images/birth-sale5.png" alt=""></div>
+                            <div style="--i: 3"><img src="./images/birth-sale6.png" alt=""></div>
+                            <div style="--i: 4"><img src="./images/birth-sale7.png" alt=""></div>
+                            <div style="--i: 5"><img src="./images/birth-sale10.png" alt=""></div>
+                        </div>
+                        <div class="third-slide">
+                            <div style="--i: 1"><img src="./images/birth-sale8.png" alt=""></div>
+                            <div style="--i: 2"><img src="./images/birth-sale9.png" alt=""></div>
+                            <div style="--i: 3"><img src="./images/birth-sale10.png" alt=""></div>
+                            <div style="--i: 4"><img src="./images/birth-sale3.png" alt=""></div>
+                            <div style="--i: 5"><img src="./images/birth-sale14.png" alt=""></div>
+                        </div>
+                        <div class="forth-slide">
+                            <div style="--i: 1"><img src="./images/birth-sale11.png" alt=""></div>
+                            <div style="--i: 2"><img src="./images/birth-sale12.png" alt=""></div>
+                            <div style="--i: 3"><img src="./images/birth-sale13.png" alt=""></div>
+                            <div style="--i: 4"><img src="./images/birth-sale14.png" alt=""></div>
+                            <div style="--i: 5"><img src="./images/birth-sale5.png" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accessories -->
+    <section class="access-sec" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container">
+            <div class="accessories-main">
+                <div class="row g-0">
+                    <div class="col-lg-6" data-aos="fade-right" data-aos-delay="100">
+                        <div class="access-img-card1"></div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+                        <div class="access-card">
+                            <h2 class="cmn-head" data-aos="fade-up" data-aos-delay="300">Jewellery</h2>
+                            <p class="cmn-para" data-aos="fade-up" data-aos-delay="400">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do labore et
+                                dolore magna aliqua Ut enim ad minim veniam.
+                            </p>
+                            <a class="cmn-btn" href="" data-aos="zoom-in" data-aos-delay="500"><span>View All</span></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-right" data-aos-delay="300">
+                        <div class="access-card">
+                            <h2 class="cmn-head" data-aos="fade-up" data-aos-delay="400">More Accessories</h2>
+                            <p class="cmn-para" data-aos="fade-up" data-aos-delay="500">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod et
+                                dolore magna aliqua Ut enim ad minim veniam.
+                            </p>
+                            <a class="cmn-btn" href="" data-aos="zoom-in" data-aos-delay="600"><span>View All</span></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-left" data-aos-delay="400">
+                        <div class="access-img-card"></div>
+                    </div>
+                </div>
+                <div class="playbtn" data-aos="zoom-in" data-aos-delay="500">
+                    <a href="https://youtu.be/7X8II6J-6mU?si=Kc6yyEdG73lVZrcE" data-fancybox="">
+                        <img src="./img/playbtn.png" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="guarantee" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-6" data-aos="fade-right" data-aos-delay="100">
+                    <h2 class="text-uppercase">Our<br> guarantee</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                        tempor incididunt ut labore et dolore magna aliqua Ut enim ad veniam.</p>
+                </div>
+                <div class="col-12 col-md-6" data-aos="fade-left" data-aos-delay="200">
+                    <div class="row">
+                        <div class="col-3" data-aos="zoom-in" data-aos-delay="300">
+                            <div class="child-guarantee">
+                                <img src="./images/gua-1.svg" alt="">
+                                <h3>Quality<br> Assured</h3>
+                            </div>
+                        </div>
+                        <div class="col-3" data-aos="zoom-in" data-aos-delay="400">
+                            <div class="child-guarantee">
+                                <img src="./images/gua-2.svg" alt="">
+                                <h3>10 Days<br> Return Policy</h3>
+                            </div>
+                        </div>
+                        <div class="col-3" data-aos="zoom-in" data-aos-delay="500">
+                            <div class="child-guarantee">
+                                <img src="./images/gua-3.svg" alt="">
+                                <h3>Secure<br> Payment</h3>
+                            </div>
+                        </div>
+                        <div class="col-3" data-aos="zoom-in" data-aos-delay="600">
+                            <div class="child-guarantee">
+                                <img src="./images/gua-3.svg" alt="">
+                                <h3>Fast<br> Payment</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who We Are -->
+    <section class="who-we-are" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container">
+            <div class="who-we-are-header" data-aos="fade-down" data-aos-delay="100">
+                <h2 class="who-head">Who we are</h2>
+                <span>The Journey</span>
+            </div>
+            <div class="who-we-are-bottom">
+                <div class="row g-0">
+                    <div class="col-lg-7" data-aos="fade-right" data-aos-delay="200">
+                        <div class="who-we-are-left">
+                            <h3 class="who-head" data-aos="fade-up" data-aos-delay="300">founded by friends</h3>
+                            <p class="cmn-para" data-aos="fade-up" data-aos-delay="400">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
+                                nostrud exercitation ullamco laboris nisi ut aliquip ex commodo consequat. Duis aute
+                                irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                                pariatur. Excepteur sint occaecat cupidatat non proident.
+                            </p>
+                            <a href="" class="cmn-btn" data-aos="zoom-in" data-aos-delay="500"><span>View All</span></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-5" data-aos="fade-left" data-aos-delay="300">
+                        <div class="who-we-are-right">
+                            <img src="./images/who-we-are-img.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="designer-sec" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container">
+            <div class="designer-top" data-aos="fade-down" data-aos-delay="100">
+                <h2>Follow @designher</h2>
+            </div>
+            <div class="designer-slid">
+                <div class="designer-card" style="--i: 1" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="./images/desig-img1.png" alt="">
+                </div>
+                <div class="designer-card" style="--i: 2" data-aos="zoom-in" data-aos-delay="150">
+                    <img src="./images/desig-img2.png" alt="">
+                </div>
+                <div class="designer-card" style="--i: 3" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="./images/desig-img3.png" alt="">
+                </div>
+                <div class="designer-card" style="--i: 4" data-aos="zoom-in" data-aos-delay="250">
+                    <img src="./images/desig-img4.png" alt="">
+                </div>
+                <div class="designer-card" style="--i: 5" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="./images/desig-img5.png" alt="">
+                </div>
+                <div class="designer-card" style="--i: 6" data-aos="zoom-in" data-aos-delay="350">
+                    <img src="./images/desig-img6.png" alt="">
+                </div>
+                <div class="designer-card" style="--i: 7" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="./images/desig-img7.png" alt="">
+                </div>
+                <div class="designer-card" style="--i: 8" data-aos="zoom-in" data-aos-delay="450">
+                    <img src="./images/desig-img8.png" alt="">
+                </div>
+                <div class="designer-card" style="--i: 9" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="./images/desig-img9.png" alt="">
+                </div>
+            </div>
+            <div class="go-to-insta">
+                <div class="main-insta">
+                    <span class="instagram text-uppercase">Go to Instagram</span>
+                    <img src="./images/down-arrow.svg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <a href="">DESIGNHER</a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="child-footer">
+                        <span class="footer-head">
+                            SHOP
+                        </span>
+                        <div class="footer-list">
+                            <ul class="foot-list">
+                                <li><a href="">SHOP</a></li>
+                                <li><a href="">NEW ARRIVAL</a></li>
+                                <li><a href="">SALES</a></li>
+                                <li><a href="">LOOK BOOK</a></li>
+                                <li><a href="">STORIES</a></li>
+                                <li><a href="">ABOUT</a></li>
+                            </ul>
+                            <ul class="foot-list">
+                                <li><a href="">ALL</a></li>
+                                <li><a href="">JEWELLERY</a></li>
+                                <li><a href="">HAIR ACCESSORIES</a></li>
+                                <li><a href="">BAGS</a></li>
+                                <li><a href="">WATCHES</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="child-footer">
+                        <span class="footer-head">HELP</span>
+                        <ul class="foot-list">
+                            <li><a href="">TRACK YOUR ORDER</a></li>
+                            <li><a href="">SHIPPING INFO</a></li>
+                            <li><a href="">RETURNS AND EXCHANGES</a></li>
+                            <li><a href="">MY ACCOUNT</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="child-footer">
+                        <span class="footer-head">CONTACT US</span>
+                        <ul class="foot-list">
+                            <li>+91 9874563210</li>
+                            <li class="text-uppercase">789654, roash, west bengal, 1/a</li>
+                        </ul>
+                        <div class="inner-footer">
+                            <span class="footer-head">SOCIAL MEDIA</span>
+                            <div>
+                                <a href="">INSTAGRAM</a>
+                                <a href="">FACEBOOK</a>
+                                <a href="">ETSY</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div clas="child-footer">
+                        <span class="footer-head">SUBSCRIBE</span>
+                        <p>Be the first to get the latest news about trends, promotions, and much more!</p>
+                        <div class="email-sub">
+                            <form class="email-form">
+                                <input type="email" placeholder="Your Email Address" required />
+                                <button type="submit">JOIN</button>
+                            </form>
+                        </div>
+                        <div class="payments">
+                            <span>Secure Payments</span>
+                            <div>
+                                <a href=""><img src="./images/g-pay.svg" alt=""></a>
+                                <a href=""><img src="./images/paypal.svg" alt=""></a>
+                                <a href=""><img src="./images/Visa.svg" alt=""></a>
+                                <a href=""><img src="./images/mastercard.svg" alt=""></a>
+                                <a href=""><img src="./images/skrill.svg" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="bottom-foot mt-2">
+                <div class="child-foot-bottom">
+                    <p>© 2024 DESIGNHER, ALL RIGHTS RESERVED</p>
+                </div>
+                <div class="child-foot-bottom foot-bottom">
+                    <a href="">TERMS OF USE</a>
+                    <a href="">PRIVACY POLICY</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+        <!-- aos -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+     <!-- LightBox -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.umd.js"></script>
+    <!-- js -->
+    <script src="./js/index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+body {
+   font-family: "Nunito Sans", sans-serif !important;
+   background-color: #F6F4F0 !important; 
+}
+
+body,
+html {
+    overflow-x: none !important;
+}
+
+ul li {
+    list-style: none !important;
+    margin : 0 !important;
+    padding: 0 !important;
+}
+
+ul {
+    padding-inline-start: 0 !important;
+}
+
+a {
+    text-decoration: none !important;
+    display: inline-block !important;
+}
+
+.container {
+    max-width: 1170px !important;
+}
+
+.blog-section {
+    padding: 90px 0;
+}
+
+.blog-card img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.blog-section .cmn-head {
+    padding-bottom: 50px;
+}
+
+.cmn-head {
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.cmn-para {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 28px;
+    color: #525252;
+}
+
+.card-head {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 39px;
+}
+
+.blog-card a {
+    font-weight: 600;
+    font-size: 16px;
+    color: #959595;
+}
+
+.col-lg-9>div.row{
+    row-gap: 80px;
+}
+
+.accordion {
+  --bs-accordion-bg: transparent !important; 
+}
+
+.accordion {
+    --bs-accordion-border-width: 0;
+    --bs-accordion-btn-padding-x: 0rem !important;
+    --bs-accordion-active-bg: transparent !important;
+    --bs-accordion-btn-focus-box-shadow: none !important;
+}
+
+.accordion-item {
+    border: none !important;
+}
+
+.search-box {
+    padding: 35px 0;
+}
+
+.form-control{
+    width: 100%;
+}
+
+.recent-img img{
+    max-width: 61px;
+    object-fit: contain;
+    width: 100%;
+}
+
+.month ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-tags {
+    margin-top: 30px;
+}
+
+.main-tags a{
+    padding: 8px 29px;
+    border: 1px solid #D9D9D9;
+    border-radius: 8px;
+    font-size: 16px;
+    line-height: 28px;
+    color: #000000;
+    font-weight: 500;
+}
+
+.accordion-button {
+    border-bottom : 1px solid rgba(150, 150, 150, 0.31) !important;
+    font-weight: 600 ;
+    font-size: 18px;
+}
+
+.menu-item a{
+    color: #353535;
+    font-size: 16px;
+}
+
+.month {
+    padding-top: 20px;
+}
+
+.month ul li a{
+    color: #515151;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.list-icon {
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.main-recent {
+    padding: 40px 0 34px 0;
+}
+
+.search-box {
+    padding: 10px 14px 10px 14px;
+    border: 1px solid #D9D9D9;
+    border-radius: 5px;
+    margin: 33px 0 37px 0;
+}
+
+
+
+
+
+
+
